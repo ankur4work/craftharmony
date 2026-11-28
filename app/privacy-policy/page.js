@@ -28,7 +28,7 @@ const sections = [
   },
   {
     heading: 'Your Rights',
-    body: 'You have the right to access, correct, or delete your personal data at any time. You may also opt out of marketing communications. To exercise these rights, please contact us at hello@craftharmony.art and we will respond within 30 days.',
+    body: 'You have the right to access, correct, or delete your personal data at any time. You may also opt out of marketing communications. To exercise these rights, please contact us at admin@craftharmony.art and we will respond within 30 days.',
   },
   {
     heading: 'Data Retention',

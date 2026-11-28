@@ -8,7 +8,7 @@ export const metadata = {
 const sections = [
   {
     heading: 'Returns Window',
-    body: 'Eligible items may be returned within 14 days of delivery when unused, undamaged, and in original packaging. To initiate a return, please contact our support team at hello@craftharmony.art before shipping any item back.',
+    body: 'Eligible items may be returned within 14 days of delivery when unused, undamaged, and in original packaging. To initiate a return, please contact our support team at admin@craftharmony.art before shipping any item back.',
   },
   {
     heading: 'Refund Processing',
