@@ -12,6 +12,9 @@ export const metadata = {
   description: 'Singapore\'s premier handmade luxury marketplace. 45+ curated masterpieces from 25+ artisan studios — pottery, textiles, woodcraft, metalwork, jewelry, lighting, and more.',
   keywords: ['Singapore handicrafts', 'luxury handmade', 'artisan decor', 'handmade pottery', 'Singapore textiles', 'brass metalwork', 'Peranakan craft', 'CraftHarmony'],
   icons: { icon: '/favicon.svg' },
+  other: {
+    'impact-site-verification': '5feb11e1-c1a4-4e66-b0b3-9b6ec5487129',
+  },
   openGraph: {
     type: 'website',
     siteName: 'CraftHarmony',
